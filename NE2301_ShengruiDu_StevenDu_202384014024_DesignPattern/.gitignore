@@ -1,0 +1,8 @@
+# Compiled output
+out/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml

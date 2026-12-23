@@ -1,0 +1,2 @@
+# Keep shell scripts runnable on Linux/macOS regardless of the authoring platform.
+*.sh text eol=lf
