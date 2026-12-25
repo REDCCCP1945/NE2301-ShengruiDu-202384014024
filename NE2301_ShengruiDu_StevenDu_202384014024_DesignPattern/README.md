@@ -1,6 +1,8 @@
 # Chain of Responsibility — Study and Proof of Concept
 
-**NE2301 Object-Oriented Design · Shengrui Du (StevenDu) · 202384014024**
+**杜晟瑞 · Shengrui Du (StevenDu) · 学号 202384014024**
+
+**NE2301 Object-Oriented Design · 网络工程专业 2301 班（特莱恩工学院 2023 级）**
 
 | Item | Value |
 | --- | --- |

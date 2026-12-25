@@ -4,8 +4,9 @@
 
 | Item | Value |
 | --- | --- |
-| Course / class | NE2301 |
-| Student | Shengrui Du (StevenDu) / 杜晟瑞 |
+| Course | NE2301 Object-Oriented Design |
+| Class | 网络工程专业 2301 班（特莱恩工学院 2023 级） |
+| Student | 杜晟瑞 / Shengrui Du (StevenDu) |
 | Student ID | 202384014024 |
 | Folder | `ShengruiDu_StevenDu_202384014024_CoursePractice` |
 | Language | Python 3.12 (standard library only — no third-party packages required) |
